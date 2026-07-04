@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ViewFinder | Image Gallery</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <div class="logo">
+
+                <i class="fa-solid fa-camera"></i>
+
+                <span>ViewFinder</span>
+
+            </div>
+
+            <ul class="nav-links">
+
+                <li><a href="#">Home</a></li>
+
+                <li><a href="#gallery">Gallery</a></li>
+
+                <li><a href="#about">About</a></li>
+
+                <li><a href="#contact">Contact</a></li>
+
+            </ul>
+
+            <a href="#gallery" class="nav-btn">Explore</a>
+
+        </nav>
+
+    </header>
+
+
+
+    <!-- ================= HERO ================= -->
+
+    <section class="hero">
+
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+
+            <h1>
+                Capture Beautiful
+                <span>Moments</span>
+            </h1>
+
+            <p>
+
+                Discover stunning photography from around the world.
+                Explore Nature, Travel, Food and Wildlife in one place.
+
+            </p>
+
+            <!-- Search -->
+
+            <div class="search-box">
+
+                <input type="text" placeholder="Search Images...">
+
+                <button>
+
+                    <i class="fa-solid fa-magnifying-glass"></i>
+
+                </button>
+
+            </div>
+
+            <div class="hero-buttons">
+
+                <a href="#gallery" class="btn-primary">
+
+                    Explore Gallery
+
+                </a>
+
+                <a href="#about" class="btn-secondary">
+
+                    Learn More
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================= STATS ================= -->
+
+    <section class="stats">
+
+        <div class="stat-card">
+
+            <i class="fa-solid fa-image"></i>
+
+            <h2>250+</h2>
+
+            <p>Photos</p>
+
+        </div>
+
+        <div class="stat-card">
+
+            <i class="fa-solid fa-layer-group"></i>
+
+            <h2>12</h2>
+
+            <p>Categories</p>
+
+        </div>
+
+        <div class="stat-card">
+
+            <i class="fa-solid fa-users"></i>
+
+            <h2>5K+</h2>
+
+            <p>Visitors</p>
+
+        </div>
+
+        <div class="stat-card">
+
+            <i class="fa-solid fa-star"></i>
+
+            <h2>4.9</h2>
+
+            <p>Rating</p>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================= GALLERY ================= -->
+
+    <section class="gallery-section" id="gallery">
+
+        <div class="section-title">
+
+            <h2>Explore Gallery</h2>
+
+            <p>
+
+                Browse our beautiful collection of hand-picked photographs.
+
+            </p>
+
+        </div>
+
+
+
+        <!-- Filter Buttons -->
+
+        <div class="filters">
+
+            <button class="active" data-filter="all">All</button>
+
+            <button data-filter="nature">Nature</button>
+
+            <button data-filter="travel">Travel</button>
+
+            <button data-filter="food">Food</button>
+
+            <button data-filter="animals">Animals</button>
+
+        </div>
+
+
+
+        <!-- Gallery Grid -->
+
+        <div class="gallery">
+
+            <!-- Image 1 -->
+
+            <div class="gallery-item nature">
+
+                <img src="images/nature.jpg.jpg" alt="Nature">
+
+                <div class="overlay">
+
+                    <h3>Green Forest</h3>
+
+                    <p>Nature</p>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- Image 2 -->
+
+            <div class="gallery-item travel">
+
+                <img src="images/mountain.jpg" alt="Travel">
+
+                <div class="overlay">
+
+                    <h3>Mountain View</h3>
+
+                    <p>Travel</p>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- Image 3 -->
+
+            <div class="gallery-item food">
+
+                <img src="images/pizza.jpg" alt="Food">
+
+                <div class="overlay">
+
+                    <h3>Italian Pizza</h3>
+
+                    <p>Food</p>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- Image 4 -->
+
+            <div class="gallery-item animals">
+
+                <img src="images/animal.jpg.jpg" alt="Animals">
+
+                <div class="overlay">
+
+                    <h3>Wild Tiger</h3>
+
+                    <p>Animals</p>
+
+                </div>
+
+            </div>
+
+                        <!-- Image 5 -->
+
+            <div class="gallery-item nature">
+
+                <img src="images/nature1.jpg.jpg" alt="Nature">
+
+                <div class="overlay">
+
+                    <h3>Blue Lake</h3>
+
+                    <p>Nature</p>
+
+                </div>
+
+            </div>
+
+            <!-- Image 6 -->
+
+            <div class="gallery-item travel">
+
+                <img src="images/travel.jpg.jpg" alt="Travel">
+
+                <div class="overlay">
+
+                    <h3>City Lights</h3>
+
+                    <p>Travel</p>
+
+                </div>
+
+            </div>
+
+            <!-- Image 7 -->
+
+            <div class="gallery-item food">
+
+                <img src="images/dessert1.jpg" alt="Food">
+
+                <div class="overlay">
+
+                    <h3>Sweet Dessert</h3>
+
+                    <p>Food</p>
+
+                </div>
+
+            </div>
+
+            <!-- Image 8 -->
+
+            <div class="gallery-item animals">
+
+                <img src="images/cparrot.jpg" alt="Animals">
+
+                <div class="overlay">
+
+                    <h3>Colorful Parrot</h3>
+
+                    <p>Animals</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+
+    <section class="about" id="about">
+
+        <div class="about-content">
+
+            <h2>About ViewFinder</h2>
+
+            <p>
+
+                ViewFinder is a modern image gallery website built with
+                HTML, CSS and JavaScript.
+
+                It features responsive layouts, category filters,
+                fullscreen image preview, smooth animations and
+                a clean professional design.
+
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- ================= NEWSLETTER ================= -->
+
+    <section class="newsletter">
+
+        <h2>Stay Updated</h2>
+
+        <p>
+
+            Subscribe to receive our latest photography collections.
+
+        </p>
+
+        <form>
+
+            <input
+                type="email"
+                placeholder="Enter your email">
+
+            <button type="submit">
+
+                Subscribe
+
+            </button>
+
+        </form>
+
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+
+    <section class="contact" id="contact">
+
+        <h2>Contact Us</h2>
+
+        <p><i class="fa-solid fa-envelope"></i> hello@viewfinder.com</p>
+
+        <p><i class="fa-solid fa-phone"></i> +92 300 1234567</p>
+
+        <p><i class="fa-solid fa-location-dot"></i> Karachi, Pakistan</p>
+
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <div class="footer-content">
+
+            <h2>ViewFinder</h2>
+
+            <p>
+
+                Discover beautiful moments through photography.
+
+            </p>
+
+            <div class="social-icons">
+
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+
+                <a href="#"><i class="fab fa-instagram"></i></a>
+
+                <a href="#"><i class="fab fa-twitter"></i></a>
+
+                <a href="#"><i class="fab fa-github"></i></a>
+
+            </div>
+
+            <p class="copyright">
+
+                © 2026 ViewFinder |
+                Designed by <strong>Wajiha Fatimah</strong>
+
+            </p>
+
+        </div>
+
+    </footer>
+
+    <!-- ================= LIGHTBOX ================= -->
+
+    <div class="lightbox">
+
+        <span class="close">&times;</span>
+
+        <img src="" class="lightbox-img" alt="Preview">
+
+        <div class="lightbox-controls">
+
+            <button id="prev">
+
+                <i class="fa-solid fa-angle-left"></i>
+
+            </button>
+
+            <button id="next">
+
+                <i class="fa-solid fa-angle-right"></i>
+
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- JavaScript -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
