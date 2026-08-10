@@ -210,9 +210,9 @@ searchInput.addEventListener("keyup",()=>{
 
 });
 
-// ==========================
+
 // SCROLL ANIMATION
-// ==========================
+
 
 const observer = new IntersectionObserver(entries=>{
 
